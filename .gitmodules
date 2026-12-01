@@ -11,3 +11,6 @@
 	path = docs
 	url = git@github.com:Chumfuchiu/wcdb-docs.git
 	branch = main
+[submodule "minimal-wcdb"]
+	path = minimal-wcdb
+	url = git@github.com:Chumfuchiu/minimal-wcdb.git
